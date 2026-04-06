@@ -81,7 +81,7 @@ We construct a **frequency dictionary** that maps each _(word, label)_ pair to t
 ### Definition
 
 $$
-\text{freqs}[(word, label)] = \text{count}
+\text{freqs}[(\text{word}, \text{label})] = \text{count}
 $$
 
 ### Interpretation
@@ -101,7 +101,7 @@ $$
 Each tweet is converted into a **numerical feature vector**:
 
 $$
-x = [1,\ \text{positive\_score},\ \text{negative\_score}]
+x = [1,\ \text{positive\-score},\ \text{negative\-score}]
 $$
 
 ### Components
@@ -196,15 +196,15 @@ Where:
 
 - Feature matrix:
 
-  $$
+$$
   X \in \mathbb{R}^{8000 \times 3}
-  $$
+$$
 
 - Labels:
 
-  $$
+$$
   Y \in \mathbb{R}^{8000 \times 1}
-  $$
+$$
 
 - Optimization:
   - Gradient descent applied over multiple iterations
